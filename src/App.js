@@ -8,7 +8,7 @@ function App() {
     <div className="container">
       <Header />
       <Navbar />
-      <Profile />
+      <Profile profile_name={"Alex"}/>
     </div>
   );
 }
