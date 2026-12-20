@@ -1,0 +1,10 @@
+.header{
+  padding: 7px;
+  display: flex;
+  align-items: center;
+}
+
+.header img{
+  width: 50px;
+  border-radius: 10px 0px 0px 10px;
+}
